@@ -1,0 +1,43 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.environments
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+
+# Testing and temporary files
+.pytest_cache/
+.coverage
+.ipynb_checkpoints/
+
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Original source datasets - do not upload
+Dataset/Original/
+
+# Generated data outputs - review before publishing
+10_Outputs/
+# Power BI files - do not upload embedded source data
+Power_BI/*.pbix
+
+# Exclude final Word documentation
+Documentation/Project documentation/
+
+# Exclude saved external website copy
+Documentation/Source_Documents/*.html
