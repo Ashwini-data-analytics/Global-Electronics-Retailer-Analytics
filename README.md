@@ -55,9 +55,9 @@ Original source files are organized in `Dataset/Original/`.
 
 **Source:** Maven Analytics / Microsoft sample retail dataset (original source reference to be verified).
 
-**Original Source URL:** To be added after verification.
 
-**License and Usage:** The applicable license and redistribution permissions must be checked before publishing original dataset files publicly.
+
+
 
 ## 4. Tools and Technologies
 
@@ -106,7 +106,7 @@ The project follows this analytical workflow:
 10. Excel analysis and dashboard development.
 11. Power BI dashboard development.
 12. Business storytelling and insight presentation.
-13. Project documentation and portfolio preparation.
+
 
 ## 6. Data Quality and Validation
 
@@ -221,7 +221,7 @@ The ETL execution log is:
 
 `etl_pipeline.log`
 
-The script descriptions summarize their intended roles based on their filenames and project workflow.
+s
 
 ## 9. REST API and ETL Integration
 
@@ -354,6 +354,7 @@ The project includes:
 | `Global_Electronics_Sales_Dashboard.xlsx` | Interactive sales analysis and dashboard |
 | `13_Monthly_Sales_Activity_Analysis.xlsx` | Monthly sales activity analysis |
 
+**Note:** The Excel workbooks are maintained locally in `10_Outputs/Excel` and are not included in this Github repository.
 Both workbooks are organized in `10_Outputs/Excel/`.
 
 ## 13. Power BI Dashboard
@@ -406,7 +407,7 @@ The dashboard screenshots are stored in `Documentation/Screenshots/`.
 ![Storytelling](Documentation/Screenshots/05_Storytelling.png)
 
 
-The Power BI report file is organized in `Power_BI/`.
+The Power BI report file is maintained locally in `Power_BI/` and is exclueded from this GitHub repository.Dashboard screenshots are provided above for review.
 
 ## 14. Project Folder Structure
 
@@ -474,6 +475,7 @@ The `.env` file contains local environment variables and database credentials. I
 | Power BI Desktop | Open and interact with the Power BI report |
 | Git | Manage project version control |
 
+**Dataset prerequisite:** The original CSV datasets are not included in this repository. Obtain the datasets from the official source listed in the Dataset Attribution section and place them in `Dataset/Original/` before executing the scripts.
 ### Python Environment Setup
 
 Run the following commands from the project root directory in the terminal.
@@ -551,17 +553,17 @@ Potential future improvements include:
 
 The core Global Electronics Retailer data analytics project has been completed.
 
-| Project Component | Status |
-|---|---|
-| Dataset inspection and validation | Completed |
-| Python data analysis and validation | Completed |
-| PostgreSQL database setup | Completed |
-| SQL schema and business analysis | Completed |
-| REST API integration | Completed |
+| Project Component                                | Status |
+|--------------------------------------------------|---|
+| Dataset inspection and validation                | Completed |
+| Python data analysis and validation              | Completed |
+| PostgreSQL database setup                        | Completed |
+| SQL schema and business analysis                 | Completed |
+| REST API integration                             | Completed |
 | ETL pipeline execution and database verification | Completed |
-| Excel analysis and dashboards | Completed |
-| Power BI dashboards and storytelling | Completed |
-| Project documentation | Completed |
+| Excel analysis and dashboards                    | Completed |
+| Power BI dashboards and storytelling             | Completed |
+| README                                           | Completed|
 
 ## 19. Author
 
@@ -569,7 +571,7 @@ The core Global Electronics Retailer data analytics project has been completed.
 
 **Project:** Global Electronics Retailer – Data Analytics
 
-**GitHub:** Add your GitHub profile or repository link here.
+**GitHub:** https://github.com/Ashwini-data-analytics/Global-Electronics-Retailer-Analytics.git
 
 **LinkedIn:** Add your LinkedIn profile link here.
 
